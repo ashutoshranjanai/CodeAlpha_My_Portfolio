@@ -28,6 +28,23 @@ function App() {
       ],
     },
     {
+      role: "Frontend Developer Intern",
+      company: "CodeAlpha",
+      duration: "1 Month",
+      date: "1 Dec 2026 – 31 Dec 2026",
+      status: "Ongoing",
+      icon: "✧",
+      description:
+        "Currently gaining practical experience in frontend development and working on building responsive, user-friendly web interfaces.",
+      tags: [
+        "Frontend Development",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Design",
+      ],
+    },
+    {
       role: "AI Prompt Engineering Intern",
       company: "InAmigos Foundation",
       duration: "2 Weeks",
