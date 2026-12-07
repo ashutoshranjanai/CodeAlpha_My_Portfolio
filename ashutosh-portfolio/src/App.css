@@ -1501,3 +1501,25 @@ button {
     transition-duration: .01ms !important;
   }
 }
+/* PROJECT CARDS SPACING */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  align-items: stretch;
+}
+
+.project-card {
+  width: 100%;
+  min-width: 0;
+}
+
+/* MOBILE RESPONSIVE SPACING */
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

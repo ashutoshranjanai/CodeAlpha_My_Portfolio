@@ -12,22 +12,6 @@ function App() {
 
   const internships = [
     {
-      role: "AI Web Development Intern",
-      company: "InAmigos Foundation",
-      duration: "2 Weeks",
-      date: "21 Nov 2026 – 5 Dec 2026",
-      status: "Ongoing",
-      icon: "✦",
-      description:
-        "Currently exploring AI-powered web development, working with modern web technologies and learning to integrate AI features into web applications.",
-      tags: [
-        "AI Web Development",
-        "Frontend Development",
-        "Python",
-        "FastAPI",
-      ],
-    },
-    {
       role: "Frontend Developer Intern",
       company: "CodeAlpha",
       duration: "1 Month",
@@ -44,6 +28,22 @@ function App() {
         "Responsive Design",
       ],
     },
+    {
+  role: "AI Web Development Intern",
+  company: "InAmigos Foundation",
+  duration: "2 Weeks",
+  date: "21 Nov 2026 – 5 Dec 2026",
+  status: "Completed",
+  icon: "✦",
+  description:
+    "Completed an AI Web Development internship, exploring AI-powered web development and working with modern web technologies to integrate AI features into web applications.",
+  tags: [
+    "AI Web Development",
+    "Frontend Development",
+    "Python",
+    "FastAPI",
+  ],
+},
     {
       role: "AI Prompt Engineering Intern",
       company: "InAmigos Foundation",
@@ -71,13 +71,31 @@ function App() {
         "A responsive weather forecast application built using HTML, CSS and JavaScript. It provides a simple interface to explore weather information.",
       tech: ["HTML", "CSS", "JavaScript"],
       demo: "https://weathernow-delta.vercel.app/",
-      github: "https://github.com/ashutoshranjanai",
+      type: "weather",
+      count: "PROJECT / 01",
+    },
+    {
+      title: "CareerIQ",
+      category: "AI-Powered Career Intelligence Platform",
+      description:
+        "An AI-powered career platform designed to help users analyze resumes, identify skill gaps, explore job recommendations, receive personalized career guidance and prepare for interviews.",
+      tech: [
+        "React",
+        "Python",
+        "FastAPI",
+        "Gemini API",
+        "LLM",
+        "RAG",
+        "Vector Embeddings",
+      ],
+      demo: "https://careeriq-kohl.vercel.app/",
+      type: "career",
+      count: "PROJECT / 02",
     },
   ];
 
   const startExperience = () => {
     setStarted(true);
-
     document.body.style.overflow = "auto";
 
     setTimeout(() => {
@@ -211,13 +229,14 @@ function App() {
             </h1>
 
             <h3>
-              Aspiring Software Develpoer | AI Enthusiast | Web Developer
+              Aspiring Software Developer | AI Enthusiast | Web Developer
             </h3>
 
             <p className="hero-description">
               A Computer Science student passionate about software development,
-              Artificial Intelligence and problem-solving. I enjoy learning exploring new technologies and building practical applications and
-              creating innovative digital soulutions.
+              Artificial Intelligence and problem-solving. I enjoy learning
+              and exploring new technologies, building practical applications
+              and creating innovative digital solutions.
             </p>
 
             <div className="hero-buttons">
@@ -283,11 +302,16 @@ function App() {
               </h3>
 
               <p>
-                I'm Ashutosh Ranjan Singh, a B.Tech Computer Science student specializing in Artificial Intelligence. I'm passionate about software development, web development, and exploring how AI can make applications smarter and more efficient.
+                I'm Ashutosh Ranjan Singh, a B.Tech Computer Science student
+                specializing in Artificial Intelligence. I'm passionate about
+                software development, web development, and exploring how AI
+                can make applications smarter and more efficient.
               </p>
 
               <p>
-I enjoy learning new technologies, developing practical projects, and improving my problem-solving skills to build meaningful and user-friendly digital experiences.
+                I enjoy learning new technologies, developing practical
+                projects, and improving my problem-solving skills to build
+                meaningful and user-friendly digital experiences.
               </p>
 
             </div>
@@ -317,16 +341,10 @@ I enjoy learning new technologies, developing practical projects, and improving 
 
           <div className="skills-grid">
 
-            {/* PROGRAMMING */}
-
             <div className="skill-card">
 
-              <div className="skill-icon">
-                ⌨️
-              </div>
-
+              <div className="skill-icon">⌨️</div>
               <span className="card-index">01</span>
-
               <h3>Programming</h3>
 
               <p>
@@ -341,16 +359,10 @@ I enjoy learning new technologies, developing practical projects, and improving 
 
             </div>
 
-            {/* FRONTEND */}
-
             <div className="skill-card">
 
-              <div className="skill-icon">
-                🎨
-              </div>
-
+              <div className="skill-icon">🎨</div>
               <span className="card-index">02</span>
-
               <h3>Frontend Development</h3>
 
               <p>
@@ -365,16 +377,10 @@ I enjoy learning new technologies, developing practical projects, and improving 
 
             </div>
 
-            {/* BACKEND */}
-
             <div className="skill-card">
 
-              <div className="skill-icon">
-                ⚙️
-              </div>
-
+              <div className="skill-icon">⚙️</div>
               <span className="card-index">03</span>
-
               <h3>Backend Development</h3>
 
               <p>
@@ -388,16 +394,10 @@ I enjoy learning new technologies, developing practical projects, and improving 
 
             </div>
 
-            {/* GENERATIVE AI */}
-
             <div className="skill-card">
 
-              <div className="skill-icon">
-                ✧
-              </div>
-
+              <div className="skill-icon">✧</div>
               <span className="card-index">04</span>
-
               <h3>Generative AI & LLM</h3>
 
               <p>
@@ -436,7 +436,7 @@ I enjoy learning new technologies, developing practical projects, and improving 
 
               <article
                 className="experience-card"
-                key={internship.role}
+                key={`${internship.company}-${internship.role}`}
               >
 
                 <div className="experience-icon">
@@ -495,7 +495,7 @@ I enjoy learning new technologies, developing practical projects, and improving 
 
         </section>
 
-        {/* PROJECTS SECTION */}
+        {/* PROJECTS SECTION - UPDATED */}
 
         <section className="section projects-section" id="projects">
 
@@ -504,8 +504,13 @@ I enjoy learning new technologies, developing practical projects, and improving 
             <span>04 / SELECTED WORK</span>
 
             <h2>
-              Featured <span>Project.</span>
+              Featured <span>Projects.</span>
             </h2>
+
+            <p className="section-subtitle">
+              A collection of applications and ideas built through
+              creativity, development and continuous learning.
+            </p>
 
           </div>
 
@@ -518,26 +523,44 @@ I enjoy learning new technologies, developing practical projects, and improving 
                 key={project.title}
               >
 
-                <div className="project-visual">
+                <div className={`project-visual ${project.type}-visual`}>
 
                   <div className="project-visual-inner">
 
-                    <span className="weather-symbol">
-                      ☀
-                    </span>
+                    {project.type === "weather" ? (
+                      <>
+                        <span className="weather-symbol">☀</span>
 
-                    <span className="weather-title">
-                      WEATHER NOW
-                    </span>
+                        <span className="weather-title">
+                          WEATHER NOW
+                        </span>
 
-                    <span className="weather-subtitle">
-                      YOUR WEATHER, AT A GLANCE
-                    </span>
+                        <span className="weather-subtitle">
+                          YOUR WEATHER, AT A GLANCE
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="weather-symbol">✧</span>
+
+                        <span className="weather-title">
+                          CAREERIQ
+                        </span>
+
+                        <span className="weather-subtitle">
+                          YOUR AI-POWERED CAREER COMPANION
+                        </span>
+
+                        <span className="career-visual-text">
+                          ANALYZE · LEARN · GROW
+                        </span>
+                      </>
+                    )}
 
                   </div>
 
                   <span className="project-count">
-                    PROJECT / 01
+                    {project.count}
                   </span>
 
                 </div>
@@ -575,14 +598,6 @@ I enjoy learning new technologies, developing practical projects, and improving 
                       className="demo-link"
                     >
                       Live Demo ↗
-                    </a>
-
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      GitHub Profile ↗
                     </a>
 
                   </div>
