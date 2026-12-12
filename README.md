@@ -1,3 +1,14 @@
-mkdir -p app/api app/core app/services app/models tests data
-touch app/__init__.py app/api/__init__.py app/core/__init__.py app/services/__init__.py app/models/__init__.py
-touch app/main.py app/core/config.py tests/test_health.py .env .gitignore README.md requirements.txt
+# Personal Portfolio
+
+A personal portfolio website built with **React** and **Node.js**, created as part of my **Web Development Internship at CodeAlpha** to showcase my projects, technical skills, and experience.
+
+## Live Demo
+- **Deployed on Vercel:** [ https://code-alpha-my-portfolio-rosy.vercel.app/ ]
+
+## Tech Stack
+- **Frontend:** React
+- **Backend:** Node.js
+- **Deployment:** Vercel
+
+## Acknowledgement
+- Built as an assigned task during the **CodeAlpha Internship Program**.
